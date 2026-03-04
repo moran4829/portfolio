@@ -1,0 +1,83 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: var(--color-bg);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.header-inner {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 20px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: 'Dancing Script', cursive;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0em;
+  line-height: 150%;
+  color: var(--color-text);
+}
+
+/* Sticky menu - gradient dark pill, shown on all pages */
+.nav-pill {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 101;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.nav-pill-inner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: linear-gradient(180deg, rgba(173, 173, 173, 0.15) -141%, rgb(23, 23, 23) 100%);
+  border-radius: 100px;
+  box-shadow: rgba(0, 0, 0, 0.28) 0px 0.706592px 0.706592px -0.583333px,
+    rgba(0, 0, 0, 0.27) 0px 1.80656px 1.80656px -1.16667px,
+    rgba(0, 0, 0, 0.26) 0px 3.62176px 3.62176px -1.75px,
+    rgba(0, 0, 0, 0.24) 0px 6.8656px 6.8656px -2.33333px,
+    rgba(0, 0, 0, 0.21) 0px 13.6468px 13.6468px -2.91667px,
+    rgba(0, 0, 0, 0.12) 0px 30px 30px -3.5px,
+    rgba(255, 255, 255, 0.15) 0px 0px 0px 2px inset;
+  pointer-events: auto;
+  backdrop-filter: blur(8px);
+  opacity: 1;
+}
+
+.nav-pill-link {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 400;
+  color: #ffffff;
+  padding: 5px 14px;
+  transition: color 0.2s;
+}
+
+.nav-pill-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .nav-pill-inner {
+    padding: 8px 16px;
+    gap: 6px;
+  }
+
+  .nav-pill-link {
+    font-size: 14px;
+  }
+}
