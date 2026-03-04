@@ -16,7 +16,7 @@ export default function Header() {
         <div className="nav-pill-inner">
           <Link to="/#hero" className="nav-pill-link">Home</Link>
           <Link to="/projects" className="nav-pill-link">Case Studies</Link>
-          <a href="https://drive.google.com/file/d/1CNN9O-x-St6vAp1GD2z3VgcxqkIjJofw/view" target="_blank" rel="noopener noreferrer" className="nav-pill-link">My Resume</a>
+          <a href="https://drive.google.com/file/d/1Aj17GZb1xNNjYY1AVJgnXZ4JMMs0Gcqk/view" target="_blank" rel="noopener noreferrer" className="nav-pill-link">My Resume</a>
         </div>
       </nav>
     </>
