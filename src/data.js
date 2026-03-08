@@ -12,6 +12,7 @@ const projectImages = {
   j: '/Images/Research-University%20Enrollment.png.png',
   k: '/Images/B2E-Assessment%20Management%20System.png',
   l: '/Images/pension-salary.png',
+  m: '/Images/Bright%20Data.jpg',
 }
 
 export const projects = [
@@ -82,6 +83,33 @@ export const projects = [
       solution: "The new system displayed each active rescue as a live timeline that updated in real time, highlighting the pilot's last known position, estimated movement, and last visual confirmation. Non critical data was hidden by default but could be expanded per case when required. This simplified the mental load and allowed commanders to oversee multiple rescues at once without losing key context.",
       outcome: 'Although the system has not yet been used in a live rescue mission, multiple simulations demonstrated that operators could successfully manage up to seven concurrent rescues — a dramatic improvement from two. They also confirmed that the hidden data was not missed during operations and that decisions were made faster and more confidently.',
       takeaway: 'By focusing the interface on stage specific, decision relevant data, the system shifted from information overload to operational clarity. This case exemplifies how UX driven prioritization in real time SaaS environments can directly impact situational performance and mission success.',
+    },
+  },
+  {
+    id: 'm',
+    slug: 'm',
+    image: projectImages.m,
+    title: 'Separating Comparison from Commitment in SaaS Checkout',
+    client: 'Bright Data',
+    services: 'UX/UI',
+    timeline: '',
+    figmaUrl: 'https://www.figma.com/proto/gBl2UIby128vjT28PM9vWN/Moran-Feldman-protfolio?page-id=118%3A2&node-id=118-13013&viewport=759%2C506%2C0.13&t=k6ePU5OYIvFQVUwT-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=118%3A13013&show-proto-sidebar=1',
+    hasBeforeAfter: true,
+    beforeAfterAfterChallenge: true,
+    beforeImage: '/Images/Subscription_bfore.png',
+    afterImage: '/Images/1.0%20Purchase_Select%20plan.png',
+    sections: {
+      context: 'Bright Data offers large datasets through a subscription model. The purchasing flow required users to select plans, compare options, and complete billing. However, the existing process created friction and cognitive overload at the most critical decision moment. My goal was to redesign the purchasing experience to reduce cognitive load, clarify value, and increase conversion.',
+      challenge: 'The existing flow mixed comparison and payment decisions in the same step. This caused several UX issues: high cognitive load during checkout, analytical thinking triggered at commitment moments, too many details presented during payment, and unnecessary drop-off points before purchase. Users had to compare plans while also making a payment decision.',
+      role: 'According to behavioral psychology, different stages of the purchase process require different modes of thinking: System 2 (analytical thinking) when comparing options and evaluating alternatives, and System 1 (fast decision making) when committing to an action. The original flow forced users to use both thinking modes at the same time. The design principle was clear: do not mix thinking modes. The solution was to separate the purchase journey into clear cognitive stages.',
+      solution: 'I separated the process into 3 clear stages — Plan Selection, Billing, and Payment — each supporting a different user mindset: comparison and strategy, verification and details, and commitment and execution. I shifted plan names from frequency (Daily/Weekly/Monthly) to purpose (Real-Time, Monitor, Report, Seasonal, Archive), reframing the decision from "how often?" to "for what purpose?" I clarified price perception by aligning pricing with the user\'s use case and reducing mental calculations. At checkout, I removed comparison entirely — users only see a concise purchase summary focused on certainty, confidence, and simplicity, with no feature tables, complex breakdowns, or plan comparison. Inspiration came from AWS Marketplace, Salesforce, and Notion/HubSpot, which apply similar patterns.',
+      outcomes: [
+        'Reduced reconsideration before purchase',
+        'Lower form friction',
+        'Reduced comparison load',
+        'Estimated conversion improvement: 10–18%',
+      ],
+      takeaway: 'Key UX principles applied: cognitive load reduction, behavioral decision design, progressive disclosure, value framing instead of price framing, and clear step-based journeys.',
     },
   },
   {

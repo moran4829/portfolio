@@ -39,10 +39,6 @@ export default function Project() {
               <em>Services</em>
               <span>{project.services}</span>
             </div>
-            <div className="detail">
-              <em>Timeline</em>
-              <span>{project.timeline}</span>
-            </div>
             {project.figmaUrl && (
               <a
                 href={project.figmaUrl}
@@ -75,7 +71,7 @@ export default function Project() {
             </section>
           )}
 
-          {project.hasBeforeAfter && (
+          {project.hasBeforeAfter && !project.beforeAfterAfterChallenge && (
             <section className="project-section before-after">
               <div className="before-after-grid">
                 <div>
@@ -102,6 +98,29 @@ export default function Project() {
             <section className="project-section">
               <h2>Challenge</h2>
               <p>{sections.challenge}</p>
+            </section>
+          )}
+
+          {project.hasBeforeAfter && project.beforeAfterAfterChallenge && (
+            <section className="project-section before-after">
+              <div className="before-after-grid">
+                <div>
+                  <h3>Before</h3>
+                  {project.beforeImage ? (
+                    <img src={project.beforeImage} alt="Before" className="before-after-image" />
+                  ) : (
+                    <div className="placeholder-image" />
+                  )}
+                </div>
+                <div>
+                  <h3>After</h3>
+                  {project.afterImage ? (
+                    <img src={project.afterImage} alt="After" className="before-after-image" />
+                  ) : (
+                    <div className="placeholder-image" />
+                  )}
+                </div>
+              </div>
             </section>
           )}
 
